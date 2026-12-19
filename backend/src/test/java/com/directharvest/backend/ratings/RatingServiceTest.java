@@ -1,6 +1,7 @@
-package com.directharvest.backend.ratings.service;
+package com.directharvest.backend.ratings;
 
 import com.directharvest.backend.ratings.repository.RatingRepository;
+import com.directharvest.backend.ratings.service.RatingService;
 import com.directharvest.backend.orders.repository.OrderRepository;
 import com.directharvest.backend.users.repository.UserRepository;
 import org.junit.jupiter.api.BeforeEach;

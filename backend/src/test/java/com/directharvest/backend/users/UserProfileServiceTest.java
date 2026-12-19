@@ -1,8 +1,9 @@
-package com.directharvest.backend.users.service;
+package com.directharvest.backend.users;
 
 import com.directharvest.backend.negotiations.repository.NegotiationRepository;
 import com.directharvest.backend.users.entity.User;
 import com.directharvest.backend.users.repository.UserRepository;
+import com.directharvest.backend.users.service.UserProfileService;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.mockito.InjectMocks;

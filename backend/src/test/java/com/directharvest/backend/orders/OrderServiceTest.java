@@ -1,8 +1,9 @@
-package com.directharvest.backend.orders.service;
+package com.directharvest.backend.orders;
 
 import com.directharvest.backend.common.enums.OrderStatus;
 import com.directharvest.backend.orders.entity.Order;
 import com.directharvest.backend.orders.repository.OrderRepository;
+import com.directharvest.backend.orders.service.OrderService;
 import com.directharvest.backend.ratings.repository.RatingRepository;
 import com.directharvest.backend.users.repository.UserRepository;
 import com.directharvest.backend.listings.repository.ListingRepository;

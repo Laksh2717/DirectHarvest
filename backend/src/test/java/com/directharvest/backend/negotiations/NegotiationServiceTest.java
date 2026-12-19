@@ -1,7 +1,8 @@
-package com.directharvest.backend.negotiations.service;
+package com.directharvest.backend.negotiations;
 
 import com.directharvest.backend.negotiations.repository.NegotiationRepository;
 import com.directharvest.backend.negotiations.repository.NegotiationEventRepository;
+import com.directharvest.backend.negotiations.service.NegotiationService;
 import com.directharvest.backend.orders.repository.OrderRepository;
 import com.directharvest.backend.listings.repository.ListingRepository;
 import com.directharvest.backend.users.repository.UserRepository;

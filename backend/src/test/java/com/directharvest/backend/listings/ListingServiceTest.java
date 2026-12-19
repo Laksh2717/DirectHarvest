@@ -1,6 +1,7 @@
-package com.directharvest.backend.listings.service;
+package com.directharvest.backend.listings;
 
 import com.directharvest.backend.listings.repository.ListingRepository;
+import com.directharvest.backend.listings.service.ListingService;
 import com.directharvest.backend.users.repository.UserRepository;
 import com.directharvest.backend.negotiations.repository.NegotiationRepository;
 import org.junit.jupiter.api.BeforeEach;
