@@ -6,6 +6,7 @@ backend/target/
 *.ear
 *.iml
 *.log
+.env
 
 # Maven Wrapper
 backend/.mvn/
