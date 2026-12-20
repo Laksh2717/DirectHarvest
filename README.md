@@ -12,7 +12,7 @@ DirectHarvest is a **farmer-to-buyer direct marketplace** built to eliminate agr
 
 This is not a CRUD app with a fancy name. It is a full production-grade system — with a negotiation state machine, scheduled jobs for edge cases, payment-ready order lifecycle, containerized deployment, automated server provisioning and configuration management via Ansible, live monitoring, and a CI/CD pipeline that runs tests before anything touches production.
 
-**Live Demo →** [https://3.108.9.48.nip.io](https://3.108.9.48.nip.io)
+**Live Demo →** [https://52.63.155.181.nip.io](https://52.63.155.181.nip.io)
 
 ---
 

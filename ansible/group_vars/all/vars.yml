@@ -1,7 +1,7 @@
 # ── Domain ────────────────────────────────────────────────────────────────────
 domain: "<ec2_ip>.nip.io"
 app_dir: "/home/ubuntu/DirectHarvest"
-aws_region: "ap-south-1"
+aws_region: "ap-southeast-2"
 s3_bucket: "directharvest-logs"
 
 # ── Database ──────────────────────────────────────────────────────────────────
